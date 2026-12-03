@@ -132,6 +132,8 @@ func RunOperator(ctx context.Context, controllerConfig *controllercmd.Controller
 			"rbac/main_attacher_binding.yaml",
 			"rbac/main_provisioner_binding.yaml",
 			"rbac/volumesnapshot_reader_provisioner_binding.yaml",
+			"rbac/configmap_and_secret_reader_driver_role.yaml",
+			"rbac/configmap_and_secret_reader_driver_rolebinding.yaml",
 			"rbac/configmap_and_secret_reader_provisioner_binding.yaml",
 			"rbac/main_resizer_binding.yaml",
 			"rbac/main_snapshotter_binding.yaml",
