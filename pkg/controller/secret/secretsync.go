@@ -85,7 +85,7 @@ func NewSecretSyncController(
 	return factory.New().WithSync(c.sync).ResyncEvery(resync).WithSyncDegradedOnError(operatorClient).WithInformers(
 		operatorClient.Informer(),
 		secretInformer.Core().V1().Secrets().Informer(),
-		configMapInformer.Core().V1().Secrets().Informer(),
+		configMapInformer.Core().V1().ConfigMaps().Informer(),
 	).ToController("SecretSync", eventRecorder)
 }
 
